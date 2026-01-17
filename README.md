@@ -1,2 +1,2 @@
-# MyFirstJavaLab
+# MyJava
 MY LABS
