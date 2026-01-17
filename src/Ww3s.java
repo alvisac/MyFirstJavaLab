@@ -9,9 +9,7 @@ that I'm typing right now, and we can write many lines and many lines
 
 //now we are going to create our first class and output
 
-import java.sql.SQLOutput;
-
-public class ww3s {
+public class Ww3s {
     public static void main(String[] args){
         System.out.println("Welcome to my first program");
         System.out.println("I'm Anthony, ");
